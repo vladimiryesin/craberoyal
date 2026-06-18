@@ -1,0 +1,257 @@
+{
+  "translations": {
+    "pageTitle": "Crabe Royal | Fruits de mer cajun a Laval",
+    "pageDescription": "Crabe Royal sert des fruits de mer bouillis style cajun, des plats frits, des assiettes, des commandes en ligne et des demandes de reservation a Laval.",
+    "brandHome": "Accueil Crabe Royal",
+    "brandTagline": "Fruits de mer a Laval",
+    "primaryNav": "Navigation principale",
+    "languageSwitch": "Choisir la langue",
+    "navExperience": "Experience",
+    "navReserve": "Reserver",
+    "navLocation": "Adresse",
+    "call": "Appeler",
+    "order": "Commander",
+    "heroAria": "Introduction Crabe Royal",
+    "heroEyebrow": "Fruits de mer bouillis | Seafood boil cajun",
+    "heroCopy": "Composez votre seau de fruits de mer: crevettes, moules, crabe, homard, ecrevisses, sauces maison, niveaux d'epices, mais, riz et pommes de terre.",
+    "orderPickup": "Commander pour emporter",
+    "requestTable": "Demander une table",
+    "heroFactsAria": "Points forts du restaurant",
+    "factOpen": "Ouvert tous les jours",
+    "factService": "Service des 12 h",
+    "factKnown": "Specialite",
+    "factBoils": "Seafood boils",
+    "factOptions": "Options",
+    "factTakeout": "Pour emporter + sur place",
+    "introAria": "Details rapides du restaurant",
+    "locationLabel": "Adresse",
+    "shortAddress": "233 Bd du Cure-Labelle, Sainte-Rose",
+    "onlineOrderLabel": "Commande en ligne",
+    "cloverPickup": "Ramassage Clover",
+    "flowEyebrow": "La formule signature",
+    "flowTitle": "Composez le boil, puis rendez-le royal.",
+    "flowCopy": "Choisissez les fruits de mer, la sauce, le piquant et les accompagnements pour un boil pense pour la table.",
+    "stepsAria": "Etapes du seafood boil",
+    "step1Title": "Choisissez les fruits de mer",
+    "step1Copy": "Crevettes, moules, crabe, ecrevisses, calamars, crevettes black tiger, bebe pieuvre ou homard.",
+    "step2Title": "Choisissez la sauce",
+    "step2Copy": "Sauce cremeuse, citron-poivre, cajun ou cari coco.",
+    "step3Title": "Choisissez le piquant",
+    "step3Copy": "Doux, moyen, piquant ou extra piquant.",
+    "step4Title": "Ajoutez les accompagnements",
+    "step4Copy": "Riz, mais, pommes de terre bouillies, nouilles, riz frit et sauce extra.",
+    "menuEyebrow": "Incontournables du menu",
+    "menuTitle": "Seafood boils, plats frits et accompagnements reconfortants.",
+    "menuCopy": "Un apercu des favoris du menu. Les prix peuvent changer; confirmez au moment de commander.",
+    "menuTabsAria": "Categories du menu",
+    "tabMixes": "Mix seafood boil",
+    "tabPound": "A la livre",
+    "tabFried": "Frits",
+    "tabPlates": "Assiettes",
+    "deliveryAria": "Commande et livraison",
+    "deliveryEyebrow": "Commander aujourd'hui",
+    "deliveryTitle": "Ramassage en ligne, questions par telephone.",
+    "deliveryCopy": "Commandez les boils, plats frits et accompagnements par Clover pour ramassage. Pour la livraison, les grands groupes ou les allergies, appelez le restaurant avant de commander.",
+    "orderOptionsAria": "Options pour commander",
+    "pickupStatus": "Disponible en ligne",
+    "pickupTitle": "Ramassage Clover",
+    "pickupCopy": "Passez votre commande en ligne et recuperez-la au 233 Bd du Cure-Labelle.",
+    "pickupAction": "Ouvrir Clover",
+    "phoneStatus": "Confirmation directe",
+    "phoneTitle": "Appeler le restaurant",
+    "phoneCopy": "Parlez a l'equipe pour les heures du jour, les questions de livraison et les commandes de groupe.",
+    "deliveryStatus": "A confirmer",
+    "deliveryOptionTitle": "Livraison locale",
+    "deliveryOptionCopy": "Aucun lien de livraison public n'est confirme ici. Appelez pour verifier les options disponibles aujourd'hui.",
+    "orderNoteTitle": "Info rapide",
+    "orderNoteCopy": "Ouvert tous les jours des 12 h. Le ramassage se fait a Sainte-Rose, Laval.",
+    "orderClover": "Commander sur Clover",
+    "serviceMockupAria": "Parcours client",
+    "serviceMockupEyebrow": "Apercu du parcours",
+    "serviceMockupTitle": "Tout ce qu'il faut pour planifier le repas.",
+    "serviceMockupCopy": "Choisissez le menu, commandez pour ramassage, demandez une table et trouvez l'adresse sans chercher.",
+    "serviceCard1Title": "Explorer le menu",
+    "serviceCard1Copy": "Voir les mixes, les choix a la livre, les plats frits et les assiettes avant de commander.",
+    "serviceCard2Title": "Commander",
+    "serviceCard2Copy": "Utiliser Clover pour le ramassage ou appeler pour les questions speciales.",
+    "serviceCard3Title": "Venir sur place",
+    "serviceCard3Copy": "Se rendre au 233 Bd du Cure-Labelle, Sainte-Rose, Laval.",
+    "boilImageAlt": "Crevettes, mais et pommes de terre dans un seafood boil",
+    "galleryAria": "Galerie de plats",
+    "galleryEyebrow": "Apercu des plats",
+    "galleryTitle": "Des boils genereux, des entrees croustillantes et des assiettes a partager.",
+    "galleryCopy": "Crevettes, ecrevisses, mais, pommes de terre, pates et plats frits: une table faite pour manger avec les mains et prendre son temps.",
+    "galleryAlt1": "Boil d'ecrevisses avec mais et pommes de terre",
+    "galleryAlt2": "Entree de crevettes frites croustillantes",
+    "galleryAlt3": "Plat de pates aux crevettes",
+    "galleryAlt4": "Bisque de crevettes avec pain grille",
+    "trustAria": "Themes des avis",
+    "trustEyebrow": "Ce que les clients retiennent",
+    "trustTitle": "Fruits de mer frais, portions genereuses, service chaleureux.",
+    "trustCopy": "Les avis publics mentionnent souvent les fruits de mer frais, les sauces savoureuses, les portions genereuses, le decor propre et le service rapide et attentionne.",
+    "proofRating": "Note sur les plateformes publiques",
+    "proofDailyValue": "Tous les jours",
+    "proofDaily": "Ouvert midi et soir",
+    "proofWaysValue": "4 etapes",
+    "proofWays": "Composez votre boil",
+    "bookingEyebrow": "Demande de reservation",
+    "bookingTitle": "Demandez une table en moins d'une minute.",
+    "bookingCopy": "Envoyez une demande de table par courriel. Pour une confirmation immediate ou un grand groupe, appelez le restaurant.",
+    "fieldName": "Nom",
+    "fieldContact": "Telephone ou courriel",
+    "fieldTime": "Heure",
+    "fieldGuests": "Invites",
+    "selectPlaceholder": "Choisir",
+    "notesPlaceholder": "Occasion, allergies, poussette ou besoins d'accessibilite",
+    "sendRequest": "Envoyer la demande",
+    "callInstead": "Appeler plutot",
+    "locationAria": "Adresse et heures",
+    "visitEyebrow": "Visitez Crabe Royal",
+    "visitCopy": "Ouvert tous les jours a partir de 12 h. Commandez d'avance pour ramassage, appelez pour les groupes ou demandez une table avant les heures de pointe.",
+    "openMap": "Ouvrir la carte",
+    "hoursTitle": "Heures",
+    "hoursWeek": "Lun-jeu",
+    "hoursWeekTime": "12 h - 21 h",
+    "hoursWeekend": "Ven-sam",
+    "hoursWeekendTime": "12 h - 22 h",
+    "hoursSunday": "Dimanche",
+    "hoursSundayTime": "12 h - 21 h",
+    "footerText": "Crabe Royal | Fruits de mer cajun a Laval",
+    "mailSubject": "Demande de reservation pour",
+    "mailIntro": "Nouvelle demande de reservation depuis craberoyal.ca",
+    "mailName": "Nom",
+    "mailContact": "Contact",
+    "mailDate": "Date",
+    "mailTime": "Heure",
+    "mailGuests": "Invites",
+    "mailNotes": "Notes",
+    "mailNoNotes": "Aucune",
+    "mailConfirm": "Veuillez repondre pour confirmer la disponibilite.",
+    "formStatus": "Ouverture d'un courriel pour confirmer la demande avec le restaurant."
+  },
+  "menu": {
+    "mixes": [
+      {
+        "name": "Prince mix",
+        "price": "29.99 $",
+        "description": "1 livre au choix: crevettes, moules, ecrevisses ou calamars, avec 2 accompagnements reguliers."
+      },
+      {
+        "name": "Crown mix",
+        "price": "74.99 $",
+        "description": "1 livre de fruits de mer, 1/2 livre de crabe, 1 queue de homard et 3 accompagnements reguliers."
+      },
+      {
+        "name": "Elites mix",
+        "price": "99.99 $",
+        "description": "2 livres de fruits de mer, 1 livre de crabe et 3 accompagnements reguliers."
+      },
+      {
+        "name": "King mix",
+        "price": "169.99 $",
+        "description": "3 livres de fruits de mer, 2 livres de crabe et 3 accompagnements reguliers."
+      },
+      {
+        "name": "Royal mix",
+        "price": "269.99 $",
+        "description": "5 livres de fruits de mer, 2 livres de crabe, 2 queues de homard, 5 accompagnements et 5 boissons."
+      }
+    ],
+    "pound": [
+      {
+        "name": "Crevettes",
+        "price": "17.99 $ / 28.99 $",
+        "description": "Demi-livre ou livre complete."
+      },
+      {
+        "name": "Moules",
+        "price": "17.99 $ / 28.99 $",
+        "description": "Demi-livre ou livre complete."
+      },
+      {
+        "name": "Crabe",
+        "price": "32.99 $ / 54.99 $",
+        "description": "Demi-livre ou livre complete."
+      },
+      {
+        "name": "Crevettes black tiger",
+        "price": "23.99 $ / 39.99 $",
+        "description": "Demi-livre ou livre complete."
+      },
+      {
+        "name": "Bebe pieuvre",
+        "price": "23.99 $ / 39.99 $",
+        "description": "Demi-livre ou livre complete."
+      },
+      {
+        "name": "Homard entier",
+        "price": "49.99 $",
+        "description": "Servi avec la sauce et le niveau de piquant de votre choix."
+      }
+    ],
+    "fried": [
+      {
+        "name": "Crevettes frites",
+        "price": "21.99 $",
+        "description": "Crevettes croustillantes avec accompagnements."
+      },
+      {
+        "name": "Calamars frits",
+        "price": "21.99 $",
+        "description": "Calamars dores, parfaits a partager."
+      },
+      {
+        "name": "Fish and chips",
+        "price": "18.99 $",
+        "description": "Un classique reconfortant."
+      },
+      {
+        "name": "Crevettes dynamite",
+        "price": "14.99 $",
+        "description": "Une entree relevee et croustillante."
+      },
+      {
+        "name": "Poulet frit",
+        "price": "14.99 $",
+        "description": "Poitrine ou ailes."
+      },
+      {
+        "name": "Frites cajun",
+        "price": "8.99 $",
+        "description": "Frites assaisonnees pour la table."
+      }
+    ],
+    "plates": [
+      {
+        "name": "Saumon",
+        "price": "19.99 $",
+        "description": "Une assiette plus legere en complement du menu seafood boil."
+      },
+      {
+        "name": "Crevettes Alfredo",
+        "price": "19.99 $",
+        "description": "Pates cremeuses aux crevettes."
+      },
+      {
+        "name": "Crab cakes",
+        "price": "16.99 $",
+        "description": "Saveur riche de crabe en entree."
+      },
+      {
+        "name": "Moules a l'ail gratinees",
+        "price": "16.99 $",
+        "description": "Une assiette a partager avec ail et fromage."
+      },
+      {
+        "name": "Chaudree de palourdes ou crevettes",
+        "price": "12.99 $",
+        "description": "Bol chaud pour commencer le repas."
+      },
+      {
+        "name": "Poutine aux crevettes",
+        "price": "22.99 $",
+        "description": "Un plat reconfortant local avec fruits de mer."
+      }
+    ]
+  }
+}

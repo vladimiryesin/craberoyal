@@ -1,0 +1,257 @@
+{
+  "translations": {
+    "pageTitle": "Crabe Royal | Cajun Seafood Boils in Laval",
+    "pageDescription": "Crabe Royal serves Cajun-style seafood boils, fried seafood, plates, desserts, takeout, online ordering, and table requests in Laval.",
+    "brandHome": "Crabe Royal home",
+    "brandTagline": "Laval seafood boils",
+    "primaryNav": "Primary navigation",
+    "languageSwitch": "Choose language",
+    "navExperience": "Experience",
+    "navReserve": "Reserve",
+    "navLocation": "Location",
+    "call": "Call",
+    "order": "Order",
+    "heroAria": "Crabe Royal introduction",
+    "heroEyebrow": "Fruits de mer bouillis | Cajun seafood boil",
+    "heroCopy": "Build a seafood bucket your way: shrimp, mussels, crab, lobster, crawfish, signature sauces, heat levels, corn, rice, and potatoes.",
+    "orderPickup": "Order pickup",
+    "requestTable": "Request a table",
+    "heroFactsAria": "Restaurant highlights",
+    "factOpen": "Open daily",
+    "factService": "12 pm service",
+    "factKnown": "Known for",
+    "factBoils": "Seafood boils",
+    "factOptions": "Options",
+    "factTakeout": "Takeout + dine-in",
+    "introAria": "Quick restaurant details",
+    "locationLabel": "Location",
+    "shortAddress": "233 Bd du Cure-Labelle, Sainte-Rose",
+    "onlineOrderLabel": "Online order",
+    "cloverPickup": "Clover pickup",
+    "flowEyebrow": "The signature flow",
+    "flowTitle": "Build the boil, then make it royal.",
+    "flowCopy": "Choose the seafood, sauce, heat, and sides for a boil built for the table.",
+    "stepsAria": "Seafood boil steps",
+    "step1Title": "Choose the catch",
+    "step1Copy": "Shrimp, mussels, crab, crawfish, calamari, black tiger shrimp, baby octopus, or lobster.",
+    "step2Title": "Pick a sauce",
+    "step2Copy": "Creamy, lemon pepper, Cajun, or coconut curry.",
+    "step3Title": "Set the heat",
+    "step3Copy": "Mild, medium, hot, or extra hot.",
+    "step4Title": "Add sides",
+    "step4Copy": "Rice, corn, boiled potatoes, noodles, fried rice, and extra sauce.",
+    "menuEyebrow": "Menu highlights",
+    "menuTitle": "Seafood boils, fried plates, and comfort sides.",
+    "menuCopy": "A snapshot of menu favorites. Prices can change; confirm when ordering.",
+    "menuTabsAria": "Menu categories",
+    "tabMixes": "Boil mixes",
+    "tabPound": "By the pound",
+    "tabFried": "Fried",
+    "tabPlates": "Plates",
+    "deliveryAria": "Ordering and delivery",
+    "deliveryEyebrow": "Order today",
+    "deliveryTitle": "Online pickup, phone support.",
+    "deliveryCopy": "Order boils, fried plates, and sides through Clover for pickup. For delivery, larger groups, or allergy questions, call the restaurant before ordering.",
+    "orderOptionsAria": "Ordering options",
+    "pickupStatus": "Available online",
+    "pickupTitle": "Clover pickup",
+    "pickupCopy": "Place your order online and pick it up at 233 Bd du Cure-Labelle.",
+    "pickupAction": "Open Clover",
+    "phoneStatus": "Direct confirmation",
+    "phoneTitle": "Call the restaurant",
+    "phoneCopy": "Talk to the team about today's hours, delivery questions, and group orders.",
+    "deliveryStatus": "Confirm first",
+    "deliveryOptionTitle": "Local delivery",
+    "deliveryOptionCopy": "No public delivery link is confirmed here. Call to check today's available options.",
+    "orderNoteTitle": "Quick info",
+    "orderNoteCopy": "Open daily from 12 pm. Pickup is in Sainte-Rose, Laval.",
+    "orderClover": "Order on Clover",
+    "serviceMockupAria": "Customer flow",
+    "serviceMockupEyebrow": "Flow preview",
+    "serviceMockupTitle": "Everything needed to plan the meal.",
+    "serviceMockupCopy": "Choose the menu, order pickup, request a table, and find the address without hunting around.",
+    "serviceCard1Title": "Explore the menu",
+    "serviceCard1Copy": "Check mixes, by-the-pound options, fried plates, and entrees before ordering.",
+    "serviceCard2Title": "Order",
+    "serviceCard2Copy": "Use Clover for pickup or call for special questions.",
+    "serviceCard3Title": "Visit",
+    "serviceCard3Copy": "Go to 233 Bd du Cure-Labelle, Sainte-Rose, Laval.",
+    "boilImageAlt": "Shrimp, corn, and potatoes in a seafood boil",
+    "galleryAria": "Food gallery",
+    "galleryEyebrow": "Food preview",
+    "galleryTitle": "Generous boils, crisp starters, and shareable plates.",
+    "galleryCopy": "Shrimp, crawfish, corn, potatoes, pasta, and fried plates: a table made for hands-on seafood and a slower meal.",
+    "galleryAlt1": "Crawfish boil with corn and potatoes",
+    "galleryAlt2": "Crispy fried shrimp appetizer",
+    "galleryAlt3": "Shrimp pasta dish",
+    "galleryAlt4": "Shrimp bisque with toasted bread",
+    "trustAria": "Review themes",
+    "trustEyebrow": "What people remember",
+    "trustTitle": "Fresh seafood, big portions, warm service.",
+    "trustCopy": "Public listings and reviews repeatedly mention fresh seafood, flavorful sauces, generous portions, clean decor, and fast friendly service.",
+    "proofRating": "Public listing rating",
+    "proofDailyValue": "Daily",
+    "proofDaily": "Lunch and supper hours",
+    "proofWaysValue": "4 ways",
+    "proofWays": "Build your boil",
+    "bookingEyebrow": "Booking request",
+    "bookingTitle": "Reserve a table in under a minute.",
+    "bookingCopy": "Send a table request by email. For immediate confirmation or a larger group, call the restaurant.",
+    "fieldName": "Name",
+    "fieldContact": "Phone or email",
+    "fieldTime": "Time",
+    "fieldGuests": "Guests",
+    "selectPlaceholder": "Select",
+    "notesPlaceholder": "Occasion, allergies, stroller space, or accessibility needs",
+    "sendRequest": "Send request",
+    "callInstead": "Call instead",
+    "locationAria": "Location and hours",
+    "visitEyebrow": "Visit Crabe Royal",
+    "visitCopy": "Open daily from 12 pm. Order ahead for pickup, call for larger groups, or request a table before peak supper hours.",
+    "openMap": "Open map",
+    "hoursTitle": "Hours",
+    "hoursWeek": "Mon-Thu",
+    "hoursWeekTime": "12 pm - 9 pm",
+    "hoursWeekend": "Fri-Sat",
+    "hoursWeekendTime": "12 pm - 10 pm",
+    "hoursSunday": "Sunday",
+    "hoursSundayTime": "12 pm - 9 pm",
+    "footerText": "Crabe Royal | Cajun seafood boils in Laval",
+    "mailSubject": "Reservation request for",
+    "mailIntro": "New reservation request from craberoyal.ca",
+    "mailName": "Name",
+    "mailContact": "Contact",
+    "mailDate": "Date",
+    "mailTime": "Time",
+    "mailGuests": "Guests",
+    "mailNotes": "Notes",
+    "mailNoNotes": "None",
+    "mailConfirm": "Please reply to confirm availability.",
+    "formStatus": "Opening an email request for the restaurant to confirm."
+  },
+  "menu": {
+    "mixes": [
+      {
+        "name": "Prince mix",
+        "price": "$29.99",
+        "description": "1 pound of shrimp, mussels, crawfish, or calamari plus 2 regular sides."
+      },
+      {
+        "name": "Crown mix",
+        "price": "$74.99",
+        "description": "1 pound seafood, 1/2 pound crab, 1 lobster tail, and 3 regular sides."
+      },
+      {
+        "name": "Elites mix",
+        "price": "$99.99",
+        "description": "2 pounds seafood, 1 pound crab, and 3 regular sides."
+      },
+      {
+        "name": "King mix",
+        "price": "$169.99",
+        "description": "3 pounds seafood, 2 pounds crab, and 3 regular sides."
+      },
+      {
+        "name": "Royal mix",
+        "price": "$269.99",
+        "description": "5 pounds seafood, 2 pounds crab, 2 lobster tails, 5 regular sides, and 5 drinks."
+      }
+    ],
+    "pound": [
+      {
+        "name": "Shrimp",
+        "price": "$17.99 / $28.99",
+        "description": "Half pound or full pound."
+      },
+      {
+        "name": "Mussels",
+        "price": "$17.99 / $28.99",
+        "description": "Half pound or full pound."
+      },
+      {
+        "name": "Crab",
+        "price": "$32.99 / $54.99",
+        "description": "Half pound or full pound."
+      },
+      {
+        "name": "Black tiger shrimp",
+        "price": "$23.99 / $39.99",
+        "description": "Half pound or full pound."
+      },
+      {
+        "name": "Baby octopus",
+        "price": "$23.99 / $39.99",
+        "description": "Half pound or full pound."
+      },
+      {
+        "name": "Whole lobster",
+        "price": "$49.99",
+        "description": "Served with your chosen sauce and heat."
+      }
+    ],
+    "fried": [
+      {
+        "name": "Fried shrimp",
+        "price": "$21.99",
+        "description": "Crisp shrimp with Cajun-friendly sides."
+      },
+      {
+        "name": "Fried calamari",
+        "price": "$21.99",
+        "description": "Golden calamari, ready for sharing."
+      },
+      {
+        "name": "Fish and chips",
+        "price": "$18.99",
+        "description": "A classic plate for seafood comfort."
+      },
+      {
+        "name": "Dynamite shrimp",
+        "price": "$14.99",
+        "description": "A punchy appetizer with heat and crunch."
+      },
+      {
+        "name": "Fried chicken",
+        "price": "$14.99",
+        "description": "Breast or wings."
+      },
+      {
+        "name": "Cajun French fries",
+        "price": "$8.99",
+        "description": "Seasoned fries for the table."
+      }
+    ],
+    "plates": [
+      {
+        "name": "Salmon",
+        "price": "$19.99",
+        "description": "A lighter plate alongside the seafood boil menu."
+      },
+      {
+        "name": "Alfredo shrimp",
+        "price": "$19.99",
+        "description": "Creamy pasta with shrimp."
+      },
+      {
+        "name": "Crab cakes",
+        "price": "$16.99",
+        "description": "Rich crab flavor in a compact starter."
+      },
+      {
+        "name": "Cheesy garlic mussels",
+        "price": "$16.99",
+        "description": "A shareable plate with garlic and cheese."
+      },
+      {
+        "name": "Clam or shrimp chowder",
+        "price": "$12.99",
+        "description": "Warm bowl for starting the meal."
+      },
+      {
+        "name": "Shrimp poutine",
+        "price": "$22.99",
+        "description": "A local comfort dish with seafood."
+      }
+    ]
+  }
+}
